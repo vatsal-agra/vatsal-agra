@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>AI/ML Engineer · Full-Stack Developer · Automation Builder</b><br/>
-  <i>2nd Year CSE (AI & ML) @ VIT Chennai · Building things that actually ship</i>
+  <i>3rd Year CSE (AI & ML) @ VIT Chennai · Building things that actually ship</i>
 </p>
 
 <p align="center">
@@ -102,7 +102,7 @@
 ## 📈 What I'm Currently Working On
 
 ```text
-🔍  Applying for AI/ML internships in Bangalore (May–July 2026)
+🔍  Applying for AI/ML internships in Bangalore (May–July 2027)
 💻  DSA practice on LeetCode
 🛠️  Building more projects in agentic AI and automation
 📚  Deepening understanding of LLM internals and RAG architectures
