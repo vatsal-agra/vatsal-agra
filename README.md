@@ -62,7 +62,8 @@
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [**Best Part Finder**](https://github.com/vatsal-agra/best-part-finder) | Finds the best part of a song from its timed lyrics, no audio needed — 91% of picks land mostly in a chorus on 162 unseen songs | TypeScript · scikit-learn |
+| [**Song Highlights**](https://github.com/vatsal-agra/song-highlights) | Finds the part of a song people skip to, using only its timed lyrics — 91% of picks land mostly in a chorus on 162 unseen songs | TypeScript · scikit-learn |
+| [**Dice Alley**](https://github.com/vatsal-agra/dice-alley) | Multiplayer game night in the browser — 9 games with live voting, voice chat and 3D tables ([play it](https://dice-alley.netlify.app)) | Next.js · Supabase · Three.js · WebRTC |
 | [**MockMate**](https://github.com/vatsal-agra/MockMate) | Multimodal AI interview coach — video analysis, facial expression + vocal confidence scoring | Flutter · Gemini API · MLKit |
 | [**ThumbnailPro AI**](https://github.com/vatsal-agra/thumbnailpro-ai) | YouTube thumbnail SaaS — 4 AI variants (Normal + Clickbait, 16:9 + 9:16) with magic editor | React · TypeScript · Gemini API |
 | [**Autonomous Content Pipeline**](https://github.com/vatsal-agra/autonomous-content-pipeline) | Zero-touch daily AI agent — concept → tagline → video → YouTube. No human input | n8n · fal.ai · YouTube API |
